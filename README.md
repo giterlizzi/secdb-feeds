@@ -2,6 +2,26 @@
 
 Security feeds for SecDB (https://secdb.nttzen.cloud).
 
+## Django4Shell
+
+**Disclosure date:** 2026-12-02
+
+### References
+- https://django4shell.com/ (Django4Shell — Critical RCE in Django 6.1.2 GeoDjango RasterField, research)
+
+
+### [CVE-2026-124827](https://secdb.nttzen.cloud/cve/detail/CVE-2026-124827)
+
+An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20.
+`django.contrib.gis.db.models.RasterField` allows the creation of files at attacker-controlled locations via the `name` parameter of a data definition. Depending on the raster driver, this could enable remote code execution.
+Earlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected.
+Django would like to thank Mohammed Fathy for reporting this issue.
+
+[![CVE-2026-124827](https://secdb.nttzen.cloud/cve/card/CVE-2026-124827)](https://secdb.nttzen.cloud/cve/detail/CVE-2026-124827)
+
+
+---
+
 ## usb2shell
 
 **Disclosure date:** 2026-11-30
