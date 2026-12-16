@@ -2,6 +2,66 @@
 
 Security feeds for SecDB (https://secdb.nttzen.cloud).
 
+## Oracle24Shell
+
+**Category:** Remote Code Execution
+
+**Disclosure date:** 2026-12-16
+
+### References
+- https://www.oracle24shell.com/ (Oracle24Shell by Xint, research)
+
+
+### [CVE-2026-127507](https://secdb.nttzen.cloud/cve/detail/CVE-2026-127507)
+
+Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).
+
+[![CVE-2026-127507](https://secdb.nttzen.cloud/cve/card/CVE-2026-127507)](https://secdb.nttzen.cloud/cve/detail/CVE-2026-127507)
+
+
+---
+
+## IIS2Bleed
+
+**Category:** Information Disclosure, Remote Code Execution
+
+**Disclosure date:** 2026-12-08
+
+### References
+- https://iis2bleed.com/ (iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey, research)
+- https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705 (Microsoft Security Update Guide: CVE-2026-145705, Microsoft)
+
+
+### [CVE-2026-145705](https://secdb.nttzen.cloud/cve/detail/CVE-2026-145705)
+
+Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.
+
+[![CVE-2026-145705](https://secdb.nttzen.cloud/cve/card/CVE-2026-145705)](https://secdb.nttzen.cloud/cve/detail/CVE-2026-145705)
+
+
+---
+
+## NemesIIS
+
+**Category:** Remote Code Execution
+
+**Disclosure date:** 2026-12-08
+
+### References
+- https://www.slcyber.io/research/nemesiis (NemesIIS: pre-auth RCE in Microsoft IIS and ASP.NET Framework, research)
+- https://watchtowr.com/intelligence/nemesiis-microsoft-iis-remote-code-execution-cve-2026-142748/ (NemesIIS (CVE-2026-142748): RCE in Microsoft IIS, watchTowr)
+- https://www.akamai.com/blog/security-research/cve-2026-142748-unauthenticated-rce-nemesiis (CVE-2026-142748: Defending Against Unauthenticated RCE (NemesIIS) in Microsoft IIS and ASP.NET, Akamai)
+
+
+### [CVE-2026-142748](https://secdb.nttzen.cloud/cve/detail/CVE-2026-142748)
+
+Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.
+
+[![CVE-2026-142748](https://secdb.nttzen.cloud/cve/card/CVE-2026-142748)](https://secdb.nttzen.cloud/cve/detail/CVE-2026-142748)
+
+
+---
+
 ## Django4Shell
 
 **Disclosure date:** 2026-12-02
@@ -435,6 +495,25 @@ setting a nonzero refcount, release the references held by those paths
 with reqsk_put() instead of freeing the request directly.
 
 [![CVE-2026-99288](https://secdb.nttzen.cloud/cve/card/CVE-2026-99288)](https://secdb.nttzen.cloud/cve/detail/CVE-2026-99288)
+
+
+---
+
+## 4EverAble2Shell
+
+**Category:** Remote Code Execution
+
+**Disclosure date:** 2026-11-12
+
+### [CVE-2026-90436](https://secdb.nttzen.cloud/cve/detail/CVE-2026-90436)
+
+** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP <Fault> carries a <detail><exceptionName> element, Axis loads the named class and, if a String <data> element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code execution. The fault is parsed while the engine resolves the target service, before any per-service handler chain runs, so authentication handlers configured on a service do not protect against it. This affects all Apache Axis 1.x versions through 1.4.
+
+
+
+As Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem.
+
+[![CVE-2026-90436](https://secdb.nttzen.cloud/cve/card/CVE-2026-90436)](https://secdb.nttzen.cloud/cve/detail/CVE-2026-90436)
 
 
 ---
