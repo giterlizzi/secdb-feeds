@@ -2,6 +2,29 @@
 
 Security feeds for SecDB (https://secdb.nttzen.cloud).
 
+## Escape2Shell
+
+**Category:** Code/Command/Log/Template Injection, Remote Code Execution
+
+**Disclosure date:** 2026-12-17
+
+### References
+- https://opensec.in/blog/escape2shell-cve-2026-128988 (escape2shell (CVE-2026-128988): 18-year-old pre-auth command injection in PHP's shell escaping, research)
+
+
+### [CVE-2026-128988](https://secdb.nttzen.cloud/cve/detail/CVE-2026-128988)
+
+Shell escaping bypass with legacy charsets can lead to command injection.
+
+escapeshellcmd(), escapeshellarg() and the escaping of the fifth argument of mail() copy the bytes of a multibyte character, as determined by the LC_CTYPE locale, without checking them for shell metacharacters, and assume that the shell uses the same charset. With a charset whose trail bytes include ASCII, such as GBK, GB18030, Big5 or Shift_JIS, selected with setlocale(), inherited by a locale-aware /bin/sh such as bash, or used as a double-byte Windows ANSI code page, a metacharacter or the closing quote can remain unescaped. An attacker who controls data escaped this way for a shell command can execute arbitrary commands with the privileges of the PHP process.
+
+This issue affects PHP versions before 8.2.37, 8.3.* before 8.3.38, 8.4.* before 8.4.29, 8.5.* before 8.5.14 and 8.6.* before 8.6.1.
+
+[![CVE-2026-128988](https://secdb.nttzen.cloud/cve/card/CVE-2026-128988)](https://secdb.nttzen.cloud/cve/detail/CVE-2026-128988)
+
+
+---
+
 ## Oracle24Shell
 
 **Category:** Remote Code Execution
